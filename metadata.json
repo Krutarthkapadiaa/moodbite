@@ -1,0 +1,7 @@
+{
+  "name": "MoodBite - Smart Restaurant Finder",
+  "description": "Find the perfect restaurant or cafe based on your mood, company, and cravings using AI and Google Maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
